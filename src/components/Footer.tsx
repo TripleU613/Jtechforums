@@ -19,6 +19,7 @@ export default function Footer() {
         <p>&copy; {new Date().getFullYear()} JTech Forums LLC.</p>
         <nav aria-label="Footer navigation">
           <Link viewTransition to="/market">Market</Link>
+          <a href={links.subdomains}>Subdomains</a>
           <Link viewTransition to="/privacy-policy">Privacy</Link>
           <Link viewTransition to="/terms">Terms</Link>
           <Link viewTransition to="/about">About</Link>
