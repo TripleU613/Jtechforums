@@ -16,6 +16,7 @@ export const links = {
   guidelines: `${FORUM}/t/5`,
   leaderboard: `${FORUM}/leaderboard`,
   dumbcourse: `${FORUM}/dumb`,
+  subdomains: `${FORUM}/subdomains`,
   signup: `${FORUM}/signup`,
   installer: "https://installer.jtechforums.org/",
   egateDownload: "https://github.com/offlinesoftwaresolutions/eGate/releases/latest",
